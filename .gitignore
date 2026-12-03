@@ -1,0 +1,6 @@
+cloudpc.config.json
+*.local.json
+*.log
+/transcripts/
+/reports/
+.DS_Store
